@@ -44,6 +44,13 @@ A private music app I built myself: one app for the phone, the car and the TV, s
 
 Kotlin · Android Media3 · Android TV · BMW Apps integration (based on the open-source AAIdrive project) · a self-hosted Subsonic-compatible music server
 
+## Documentation
+
+- [Architecture](docs/architecture.md)
+- [Features](docs/features.md)
+- [Car integration](docs/car-integration.md)
+- [Tech stack](docs/tech.md)
+
 ## About this repository
 
 This repository is a showcase only. The source code, the app and the server are private and are not available for download.
